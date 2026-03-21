@@ -151,17 +151,6 @@ footer {
 	color: var(--white);
 }
 
-/* MOBILE */
-@media (max-width: 767px) {
-	#ascii-panda,
-	#ascii-boxing-glove {
-		display: none;
-	}
-
-	nav ul {
-		gap: 2rem;
-	}
-}
 
 /* LARGE */
 @media (min-width: 1024px) {
