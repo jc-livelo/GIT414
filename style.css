@@ -79,6 +79,11 @@ body {
 	overflow-x: hidden;
 }
 
+pre {
+	overflow-x: hidden;
+	max-width: 100%;
+}
+
 header {
 	background-color: var(--black);
 	color: var(--white);
