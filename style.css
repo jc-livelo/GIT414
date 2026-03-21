@@ -155,9 +155,7 @@ footer {
 @media (max-width: 767px) {
 	#ascii-panda,
 	#ascii-boxing-glove {
-		font-size: 0.38rem;
-		line-height: 1.05;
-		overflow-x: hidden;
+		display: none;
 	}
 
 	nav ul {
