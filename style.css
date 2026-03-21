@@ -57,11 +57,10 @@ table {
 
 /* ROOT VARIABLES */
 
-:root{
+:root {
     --black: #212121;
     --white: #F5F5F5;
     --lt-blue: #DCFAFC;
-
     --font-base: 'Datatype', monospace;
 }
 
@@ -117,7 +116,6 @@ nav ul {
 	padding: 0;
 	margin: 0.5rem;
 	gap: 200px;
-
 }
 
 main {
@@ -153,6 +151,20 @@ footer {
 	color: var(--white);
 }
 
+/* MOBILE */
+@media (max-width: 767px) {
+	#ascii-panda,
+	#ascii-boxing-glove {
+		font-size: 0.38rem;
+		line-height: 1.05;
+		overflow-x: hidden;
+	}
+
+	nav ul {
+		gap: 2rem;
+	}
+}
+
 /* LARGE */
 @media (min-width: 1024px) {
 	main {
@@ -161,6 +173,3 @@ footer {
 		padding: 2rem;
 	}
 }
-
-
-
